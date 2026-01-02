@@ -1,0 +1,11 @@
+package com.swapnilprojects.accounts.service;
+
+import com.swapnilprojects.accounts.dto.CustomerDto;
+
+public interface IAccountService {
+
+    /**
+     * @param customerDto - CustomerDto Object
+     * */
+    void createAcount(CustomerDto customerDto);
+}
