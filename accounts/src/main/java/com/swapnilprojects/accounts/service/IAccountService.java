@@ -8,4 +8,5 @@ public interface IAccountService {
      * @param customerDto - CustomerDto Object
      * */
     void createAcount(CustomerDto customerDto);
+    CustomerDto fetchAccountDetails(String mobileNumber);
 }

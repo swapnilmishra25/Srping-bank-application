@@ -15,9 +15,12 @@ public class Accounts extends BaseEntity {
 
     @Id
     @Column(name = "account_id")
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long accountId;
 
-    private String accountNumber;
+    private Long customerId;
+
+    private Long accountNumber;
 
     private String accountType;
 
