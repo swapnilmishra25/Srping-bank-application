@@ -9,4 +9,5 @@ public interface IAccountService {
      * */
     void createAcount(CustomerDto customerDto);
     CustomerDto fetchAccountDetails(String mobileNumber);
+    boolean updateAccount(CustomerDto customerDto);
 }
